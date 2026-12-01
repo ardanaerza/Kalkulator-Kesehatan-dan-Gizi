@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kelompok 3</title>
+  <link rel="stylesheet" href="dua.css">
+  <script src="tiga.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="beranda.html">Kalkulator<span> Kesehatan dan Gizi</span></a>
+
+    <button class="menu-button" id="menu-button" type="button"
+      aria-label="Buka menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav" id="main-nav">
+      <a href="beranda.html">Beranda</a>
+      <a class="active" href="bmi.html">Kalkulator BMI</a>
+      <a href="kalori.html">Kalkulator kalori</a>
+      <a href="makanan.html">Tabel kalori makanan</a>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <section class="section">
+      <div class="section-heading">
+        <p class="eyebrow">FITUR 01</p>
+        <h1>Kalkulator BMI</h1>
+        <p>Masukkan berat dan tinggi badan untuk menghitung perkiraan BMI.</p>
+      </div>
+
+      <div class="tool-card">
+        <form id="bmi-form" class="form-grid" novalidate>
+          <div class="field">
+            <label for="weight">Berat badan</label>
+            <div class="input-unit">
+              <input id="weight" type="number" min="10" max="500" step="0.1"
+                placeholder="Contoh: 60" required>
+              <span>kg</span>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="height">Tinggi badan</label>
+            <div class="input-unit">
+              <input id="height" type="number" min="50" max="250" step="0.1"
+                placeholder="Contoh: 165" required>
+              <span>cm</span>
+            </div>
+          </div>
+
+          <button class="button field-full" type="submit">Hitung BMI</button>
+        </form>
+
+        <p class="error" id="bmi-error" role="alert"></p>
+
+        <div class="result" id="bmi-result" aria-live="polite" hidden>
+          <p>Hasil BMI kamu</p>
+          <strong id="bmi-value"></strong>
+          <span class="badge" id="bmi-category"></span>
+        </div>
+
+        <p class="disclaimer">
+          Kategori ini ditujukan untuk orang dewasa. BMI merupakan perkiraan,
+          bukan diagnosis kesehatan.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer> · Web edukasi kesehatan dan gizi</footer>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kelompok 3</title>
+  <link rel="stylesheet" href="dua.css">
+  <script src="tiga.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="beranda.html">Kalkulator<span> Kesehatan dan Gizi</span></a>
+
+    <button class="menu-button" id="menu-button" type="button"
+      aria-label="Buka menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav" id="main-nav">
+      <a href="beranda.html">Beranda</a>
+      <a href="bmi.html">Kalkulator BMI</a>
+      <a href="kalori.html">Kalkulator kalori</a>
+      <a class="active" href="makanan.html">Tabel kalori makanan</a>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <section class="section">
+      <div class="section-heading">
+        <p class="eyebrow">FITUR 03</p>
+        <h1>Tabel kalori makanan</h1>
+        <p>Cari makanan, lalu tambahkan ke daftar untuk menghitung totalnya.</p>
+      </div>
+
+      <div class="tool-card">
+        <div class="field search-field">
+          <label for="food-search">Cari nama makanan</label>
+          <input id="food-search" type="search" placeholder="Contoh: nasi">
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Makanan</th>
+                <th>Porsi contoh</th>
+                <th>Kalori</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="food-list"></tbody>
+          </table>
+        </div>
+
+        <div class="daily-total">
+          <div>
+            <p>Total pilihan</p>
+            <strong id="daily-total">0 kkal</strong>
+          </div>
+          <button class="button button-light" id="clear-foods" type="button">
+            Hapus pilihan
+          </button>
+        </div>
+
+        <ul class="food-log" id="food-log"></ul>
+
+        <p class="disclaimer">
+          Kalori pada tabel merupakan perkiraan per porsi contoh. Nilainya dapat
+          berbeda tergantung ukuran porsi, bahan, dan cara memasak.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer> · Web edukasi kesehatan dan gizi</footer>
+</body>
+</html>
